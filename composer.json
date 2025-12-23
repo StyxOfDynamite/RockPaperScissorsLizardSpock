@@ -1,0 +1,30 @@
+{
+    "name": "lukes/rockpaperlizardspock",
+    "description": "RockPaperLizardSpock project",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "styxofdynamite/rock-paper-scissors": "^1.0"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.7",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "RockPaperLizardSpock\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luke",
+            "email": "hello@lukestorer.dev"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/styxofdynamite/rockpaperscissors.git"
+        }
+    ]
+}

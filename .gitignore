@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+composer.lock
+.env
+.DS_Store
+.idea/
+.vscode/
+
+/build/
+*.log
